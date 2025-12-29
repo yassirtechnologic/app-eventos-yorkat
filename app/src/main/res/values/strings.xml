@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Eventos York &amp; Katy</string>
+    <string name="app_title">Eventos York &amp; Katy</string>
+    <string name="cd_imagen_galeria">Imagen de galería</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_logo">Logo de Eventos York y Katy</string>
+    <string name="cd_titulo">Título de la aplicación Eventos York y Katy</string>
+    <string name="cd_imagen_ilustrativa">Imagen ilustrativa</string>
+    <string name="cd_plato">Imagen de plato</string>
+    <string name="cd_alcohol">Imagen de bebidas con alcohol</string>
+    <string name="cd_bebidas">Imagen de bebidas</string>
+    <string name="cd_cerdo">Imagen de platos de cerdo</string>
+    <string name="cd_ensalada_cesar">Imagen de Ensalada César</string>
+    <string name="cd_entrantes">Imagen de entrantes</string>
+    <string name="cd_marisco">Plato de mariscos</string>
+    <string name="cd_pastel">Imagen de pastel</string>
+    <string name="cd_pescado">Imagen de plato de pescado</string>
+    <string name="cd_pollo">Imagen de plato de pollo</string>
+    <string name="cd_ternera">Imagen de plato de ternera</string>
+    <string name="cd_veganos_celiacos">Imagen de opciones veganas y para celíacos</string>
+    <string name="cd_presentacion">Imagen de presentación del Menú El York</string>
+
+    <!-- Botones del menú principal -->
+    <string name="btn_inicio">🏠 Inicio</string>
+    <string name="btn_servicios">💼 Servicios</string>
+    <string name="btn_tipos_eventos">🎊 Tipos de Eventos</string>
+    <string name="btn_crear">📝 Crear evento</string>
+    <string name="btn_ver">📅 Ver eventos</string>
+    <string name="btn_galeria">🖼 Galería</string>
+    <string name="btn_contacto">📞 Contacto</string>
+    <string name="btn_testimonios">💬 Testimonios</string>
+    <string name="btn_menu_comida">🍽 Menú de Comida</string>
+    <string name="btn_volver">🔙 Volver</string>
+    <string name="volver">Volver</string>
+
+    <!-- Títulos para Activities nuevas -->
+    <string name="servicios_title">Servicios</string>
+    <string name="tipos_eventos_title">Tipos de Eventos</string>
+
+    <!-- Mensajes genéricos -->
+    <string name="categoria_desc_default">Contenido próximamente.</string>
+
+    <!-- Inicio -->
+    <string name="inicio_titulo">Eventos York &amp; Katy</string>
+    <string name="inicio_slogan">El sabor del York. El estilo de Katy. La magia de tu evento.</string>
+    <string name="inicio_desc_1">Somos una pareja apasionada por crear celebraciones memorables.</string>
+    <string name="inicio_desc_2">York, cocinero con más de 15 años de experiencia. Katy, organizadora y decoradora de eventos con gusto y estilo.</string>
+    <string name="inicio_desc_3">Hacemos el evento de tus sueños en Mallorca, España y León, Nicaragua.</string>
+
+    <!-- Lista de eventos -->
+    <string name="lista_eventos_vacia">No hay eventos todavía. ¡Crea el primero! 🎉</string>
+
+    <!-- Formulario -->
+    <string name="form_nombre_hint">📛 Nombre del evento</string>
+    <string name="form_fecha_hint">📅 Fecha</string>
+    <string name="form_ubicacion_hint">📍 Ubicación</string>
+    <string name="form_descripcion_hint">📝 Descripción</string>
+    <string name="form_btn_guardar">💾 Guardar evento</string>
+
+    <!-- Contacto -->
+    <string name="contacto_titulo">Contacto</string>
+    <string name="contacto_nombre">Nombre</string>
+    <string name="contacto_hint_nombre">Tu nombre completo</string>
+    <string name="contacto_email">Email</string>
+    <string name="contacto_hint_email">tu@correo.com</string>
+    <string name="contacto_telefono">Teléfono</string>
+    <string name="contacto_hint_telefono">Ej. +34 600 000 000</string>
+    <string name="contacto_mensaje">Mensaje</string>
+    <string name="contacto_hint_mensaje">Cuéntanos tu idea…</string>
+    <string name="contacto_btn_email">Enviar por Email</string>
+    <string name="contacto_btn_whatsapp">Enviar por WhatsApp</string>
+
+    <!-- Testimonios -->
+    <string name="testimonios">Testimonios</string>
+    <string name="testimonios_vacio">Todavía no hay testimonios. ¡Sé el primero en compartir tu experiencia! 💬</string>
+    <string name="testimonio_nombre_default">Cliente</string>
+    <string name="testimonio_fecha_default">Fecha no disponible</string>
+    <string name="testimonio_texto_default">Sin comentarios.</string>
+
+    <!-- Galería -->
+    <string name="galeria_titulo">Galería</string>
+    <string name="galeria_vacia">Aún no hay imágenes</string>
+    <string name="galeria_error_carga">No se pudo cargar la imagen</string>
+    <string name="galeria_permiso_rationale">Necesitamos acceso a tus imágenes para mostrarlas en la galería.</string>
+    <string name="galeria_agregar">Añadir</string>
+    <string name="galeria_imagen">Imagen de galería</string>
+    <string name="galeria_eliminada">Imagen removida de tu galería</string>
+    <string name="btn_subir_imagen">Subir imagen</string>
+    <string name="subir_imagen">Subir imagen</string>
+    <string name="error_picker">No se pudo abrir el selector: %1$s</string>
+    <string name="error_borrar">No se pudo borrar: %1$s</string>
+    <string name="galeria_imagen_desc">Imagen de galería</string>
+
+    <!-- Admin / Permisos -->
+    <string name="accion_solo_admin">Acción disponible solo para el administrador.</string>
+    <string name="admin_email">yorkat@gmail.com</string>
+    <string name="admin_uid">QCO5ZiUMetNizEu09vZRKqI6NH12</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Iniciar sesión (admin)</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_error">No se pudo iniciar sesión: %1$s</string>
+
+    <!-- Login (compatibilidad con admin_…) -->
+    <string name="admin_acceso_titulo">@string/login_titulo</string>
+    <string name="admin_correo_hint">@string/login_email</string>
+    <string name="admin_contrasena_hint">@string/login_password</string>
+    <string name="admin_btn_acceder">@string/login_entrar</string>
+    <string name="admin_error_campos">Completa correo y contraseña.</string>
+    <string name="admin_error_auth">Credenciales no válidas.</string>
+    <string name="admin_bienvenido">¡Bienvenido!</string>
+
+    <!-- Carta / Platos -->
+    <string name="menu_comida_titulo">🍽 Carta de Platos</string>
+    <string name="plato_nombre_default">Nombre del plato</string>
+    <string name="plato_desc_default">Descripción breve del plato</string>
+
+    <!-- Secciones del menú -->
+    <string name="presentacion_titulo">Presentación</string>
+    <string name="alcohol_titulo">Alcohol</string>
+    <string name="bebidas_titulo">Bebidas</string>
+    <string name="alcohol_desc">Disfruta nuestras opciones con alcohol: vinos, cervezas y cocteles, siempre con consumo responsable.</string>
+    <string name="bebidas_desc">Descubre nuestra selección de bebidas para todos los gustos.</string>
+    <string name="cerdo_titulo">Cerdo</string>
+    <string name="cerdo_desc">Opciones deliciosas con cerdo: al horno, asado, con salsas y más.</string>
+    <string name="ensaladas_titulo">Ensaladas</string>
+    <string name="ensalada_cesar">🥗 Ensalada César</string>
+    <string name="ensaladas_desc">Variedad de ensaladas frescas personalizables.</string>
+    <string name="entrantes_titulo">Entrantes</string>
+    <string name="entrantes_desc">Descubre nuestros deliciosos entrantes: croquetas, tostas, calamares y más.</string>
+    <string name="marisco_titulo">Mariscos</string>
+    <string name="marisco_desc">Selección de mariscos frescos según temporada.</string>
+    <string name="pasteles_titulo">Pasteles</string>
+    <string name="pasteles_desc">Disfruta de nuestros pasteles caseros, elaborados con ingredientes frescos.</string>
+    <string name="pescado_titulo">Pescado</string>
+    <string name="pescado_desc">Disfruta de nuestro delicioso pescado preparado con ingredientes frescos del mar. Elige cómo lo deseas: a la plancha, empanado o con salsa especial.</string>
+    <string name="pollo_titulo">Pollo</string>
+    <string name="pollo_desc">Elige tu pollo como lo desees: a la parrilla, empanado o con nuestra salsa especial. Acompáñalo con arroz, ensalada o papas.</string>
+    <string name="ternera_titulo">Ternera</string>
+    <string name="ternera_desc">Cortes selectos de ternera, a la parrilla o en salsa, con guarniciones a elección.</string>
+    <string name="veganos_celiacos_titulo">Opciones Veganas y para Celíacos</string>
+    <string name="veganos_celiacos_desc">Opciones sin gluten y 100% vegetales, con el mismo sabor y calidad de siempre.</string>
+    <string name="presentacion_desc">Cada plato que hacemos está pensado para que no sea solo una comida, sino una experiencia que quede en tu memoria. Creemos que los momentos especiales merecen sabores únicos.</string>
+
+</resources>
+
+
+
+
+

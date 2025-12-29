@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema global de la app basado en Material 3 -->
+    <style name="Theme.EventosYorkKaty" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Puedes definir colores personalizados si quieres, pero no es obligatorio -->
+        <!-- Ejemplo (opcional):
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        -->
+        <!-- Fondo global (si lo quieres mantener) -->
+        <item name="android:windowBackground">@drawable/fondo</item>
+    </style>
+</resources>

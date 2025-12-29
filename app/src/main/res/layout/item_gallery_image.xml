@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:background="@drawable/borde_imagen"
+    android:padding="2dp">
+
+    <!-- 🖼️ Imagen de galería -->
+    <ImageView
+        android:id="@+id/imgItem"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:cropToPadding="true"
+        android:background="@android:color/black"
+        android:contentDescription="@string/galeria_imagen_desc"
+        android:elevation="3dp"
+        android:outlineProvider="bounds"
+        android:clipToOutline="true" />
+
+</FrameLayout>
+
+
+
+
+

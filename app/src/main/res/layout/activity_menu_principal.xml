@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_margin="16dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/logo"
+        android:background="@drawable/borde_imagen"
+        android:padding="6dp"
+        android:contentDescription="@string/cd_logo" />
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgLogo"
+        android:text="@string/app_title"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:background="@color/menuPanelOverlay"
+        android:padding="12dp"
+        android:shadowColor="@android:color/black"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:layout_marginBottom="8dp"
+        android:contentDescription="@string/cd_titulo" />
+
+    <!-- Contenido con scroll (botones) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/txtTitulo"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@color/menuPanelOverlay"
+            android:gravity="center_horizontal">
+
+            <Button
+                android:id="@+id/btnInicio"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_inicio"
+                android:contentDescription="@string/btn_inicio" />
+
+            <Button
+                android:id="@+id/btnServicios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💼 Servicios"
+                android:background="@drawable/btn_fondo"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="12dp"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnTiposEventos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎊 Tipos de Eventos"
+                android:background="@drawable/btn_fondo"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="12dp"
+                android:padding="12dp" />
+
+
+            <Button
+                android:id="@+id/btnCrear"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_crear"
+                android:contentDescription="@string/btn_crear" />
+
+            <Button
+                android:id="@+id/btnVer"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_ver"
+                android:contentDescription="@string/btn_ver" />
+
+            <Button
+                android:id="@+id/btnGaleria"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_galeria"
+                android:contentDescription="@string/btn_galeria" />
+
+            <Button
+                android:id="@+id/btnContacto"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_contacto"
+                android:contentDescription="@string/btn_contacto" />
+
+            <Button
+                android:id="@+id/btnTestimonios"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_testimonios"
+                android:contentDescription="@string/btn_testimonios" />
+
+            <Button
+                android:id="@+id/btnMenuComida"
+                style="@style/BotonMenuLateral"
+                android:text="@string/btn_menu_comida"
+                android:contentDescription="@string/btn_menu_comida" />
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
+
+
+
+
+
+
+

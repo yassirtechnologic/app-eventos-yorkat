@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo">
+
+    <!-- 📜 Contenido con scroll -->
+    <ScrollView
+        android:id="@+id/scrollFormulario"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="8dp"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp"
+            android:background="@color/menuPanelOverlay">
+
+            <!-- 📝 Campos del formulario -->
+            <EditText
+                android:id="@+id/etNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/field_bg"
+                android:hint="@string/form_nombre_hint"
+                android:inputType="textCapWords|textPersonName"
+                android:imeOptions="actionNext"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:autofillHints="name" />
+
+            <EditText
+                android:id="@+id/etFecha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/field_bg"
+                android:hint="@string/form_fecha_hint"
+                android:inputType="date"
+                android:imeOptions="actionNext"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:autofillHints="birthday" />
+
+            <EditText
+                android:id="@+id/etUbicacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/field_bg"
+                android:hint="@string/form_ubicacion_hint"
+                android:inputType="textCapWords|textPostalAddress"
+                android:imeOptions="actionNext"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:autofillHints="postalAddress" />
+
+            <EditText
+                android:id="@+id/etDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="4"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/field_bg"
+                android:gravity="top|start"
+                android:hint="@string/form_descripcion_hint"
+                android:inputType="textMultiLine|textCapSentences"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <!-- 💾 Guardar -->
+            <Button
+                android:id="@+id/btnGuardar"
+                style="@style/BotonMenuLateral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/form_btn_guardar" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
+
+
+
+
+
+
+

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center"
+            android:background="@color/menuPanelOverlay">
+
+            <ImageView
+                android:id="@+id/imgAlcohol"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/alcohol"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:layout_marginBottom="16dp"
+                android:contentDescription="@string/cd_alcohol" />
+
+            <TextView
+                android:id="@+id/tvDescripcionAlcohol"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/alcohol_desc"
+                android:textSize="18sp"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:padding="12dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
+
+
+
+
+
+
+
+
+
+
